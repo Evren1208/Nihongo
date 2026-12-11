@@ -40,16 +40,6 @@ window.LESSONS["2026-12-12"]={
       "exampleZh": "请在这里稍等。"
     },
     {
-      "word": "通る",
-      "reading": "とおる",
-      "pos": "一类动词・第14课复习",
-      "meaning": "经过",
-      "collocation": "駅前を通る",
-      "example": "このバスは駅前を通ります。",
-      "exampleKana": "このばすはえきまえをとおります。",
-      "exampleZh": "这辆公交经过车站前。"
-    },
-    {
       "word": "使う",
       "reading": "つかう",
       "pos": "一类动词・第15课复习",
